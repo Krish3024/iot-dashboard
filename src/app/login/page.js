@@ -143,7 +143,7 @@ export default function Login() {
             {/* Register Link */}
             <div className="mt-6 text-center">
               <p className="text-gray-600 dark:text-gray-400">
-                Don't have an account?{" "}
+                Don&apos;t have an account?{" "}
                 <button
                   onClick={() => router.push("/register")}
                   className="text-green-600 hover:text-green-700 dark:text-green-400 dark:hover:text-green-300 font-medium hover:underline transition-colors"
