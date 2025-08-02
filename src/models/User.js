@@ -1,8 +1,17 @@
-import mongoose from 'mongoose';
+// src/models/User.js
+import mongoose from "mongoose";
 
 const UserSchema = new mongoose.Schema({
-  username: { type: String, required: true, unique: true },
-  password: { type: String, required: true },
+  username: {
+    type: String,
+    required: true,
+    unique: true,
+  },
+  password: {
+    type: String,
+    required: true,
+  },
 });
 
-export default mongoose.models.User || mongoose.model("User", UserSchema);
+// Only create model if it doesn't exist (to avoid OverwriteModelError)
+export const User = mongoose.models.User || mongoose.model("User", UserSchema);
